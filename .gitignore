@@ -1,0 +1,12 @@
+# Archivos temporales de Tableau
+~*.twb
+~*.twbr
+*.twbx.bak
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Datos sensibles (descomenta si aplica)
+# *.csv
